@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFF0F5; /* Lavender Blush / Soft Pink */
+  --foreground: #4A3B3C; /* Warm Dark Grey/Brown for text */
+  --gold: #B76E79; /* Rose Gold */
+  --gold-dark: #9E5B65; /* Darker Rose Gold */
+  --gold-light: #E0BFB8; /* Light Rose Gold / Champagne */
+  --maroon: #8A4F5A; /* Deep Mauve/Rose */
+  --cream: #FFF9F9; /* Very soft pinkish white */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-gold: var(--gold);
+  --color-gold-dark: var(--gold-dark);
+  --color-gold-light: var(--gold-light);
+  --color-maroon: var(--maroon);
+  --color-cream: var(--cream);
+  --color-ivory: #FFFFF0;
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-lato);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #2D1B1E; /* Dark Rose/Plum base */
+    --foreground: #FADADD; /* Pale Pink text */
+    --gold: #B76E79;
+    --maroon: #E0BFB8; 
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+}
+
+/* Hide scrollbar for smooth cinematic feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold-dark);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
