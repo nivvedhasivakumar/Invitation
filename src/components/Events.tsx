@@ -15,13 +15,13 @@ export default function Events() {
           className="mb-16 flex flex-col items-center"
         >
           <p className="font-sans text-xl text-foreground mb-4">
-            Smt. Sumathi Sivakumar &amp; Sri. Sivakumar
+            Smt. Sumathi &amp; Sri. Sivakumar
           </p>
           <p className="font-sans text-xl text-foreground mb-4">
             WITH
           </p>
           <p className="font-sans text-xl text-foreground mb-4">
-            Smt. Sumathi Sankar &amp; Sri. Sankar
+            Smt. Sumathi &amp; Sri. Sankar
           </p>
           <p className="font-serif italic text-gold-dark text-2xl mb-8">
             cordially invite you
@@ -42,7 +42,7 @@ export default function Events() {
             transition={{ duration: 1 }}
             className="text-center md:text-right pr-4 md:pr-8"
           >
-            <h3 className="font-serif text-xl sm:text-3xl md:text-4xl text-maroon mb-1 sm:mb-2 whitespace-nowrap">Nivvedha Sivakumar</h3>
+            <h3 className="font-serif text-xl sm:text-3xl md:text-4xl text-maroon mb-1 sm:mb-2 whitespace-nowrap">Nivvedha</h3>
             <p className="font-sans text-foreground/70 uppercase tracking-widest text-[10px] sm:text-sm">MBA</p>
           </motion.div>
 
@@ -53,8 +53,8 @@ export default function Events() {
             transition={{ duration: 1 }}
             className="text-center md:text-left pl-4 md:pl-8"
           >
-            <h3 className="font-serif text-xl sm:text-3xl md:text-4xl text-maroon mb-1 sm:mb-2 whitespace-nowrap">Subbiah Sankar</h3>
-            <p className="font-sans text-foreground/70 uppercase tracking-widest text-[10px] sm:text-sm mb-1 sm:mb-2">M.A. Eng</p>
+            <h3 className="font-serif text-xl sm:text-3xl md:text-4xl text-maroon mb-1 sm:mb-2 whitespace-nowrap">Subbiah</h3>
+            <p className="font-sans text-foreground/70  tracking-widest text-[10px] sm:text-sm mb-1 sm:mb-2">M.A.(Eng Lit)</p>
           </motion.div>
         </div>
 
